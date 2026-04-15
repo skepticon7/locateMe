@@ -1,0 +1,42 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:map="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Locate Me Button -->
+    <Button
+        android:id="@+id/btnLocateMe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Locate Me" />
+
+    <!-- Latitude -->
+    <TextView
+        android:id="@+id/tvLatitude"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Latitude: --"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp" />
+
+    <!-- Longitude -->
+    <TextView
+        android:id="@+id/tvLongitude"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Longitude: --"
+        android:layout_marginTop="4dp"
+        android:textSize="16sp" />
+
+    <!-- Map Fragment -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
